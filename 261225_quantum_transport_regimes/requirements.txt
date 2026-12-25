@@ -1,0 +1,5 @@
+numpy>=2
+scipy
+matplotlib
+vtk>=9
+imageio-ffmpeg

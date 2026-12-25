@@ -1,0 +1,575 @@
+{
+  "crosschecks": {
+    "Allowed": {
+      "constant_mass_CN_FFT_SSF": [
+        {
+          "dt_fs": 0.02,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.024442109354533934,
+          "regional_abs_max": 0.0015132944478424282,
+          "norm_error": 2.808864252301646e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.01,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0015103769427549686,
+          "regional_abs_max": 0.00034792616802770127,
+          "norm_error": 2.623457007189245e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.005,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00038271730288520425,
+          "regional_abs_max": 8.588779175222605e-05,
+          "norm_error": 6.890044090823721e-13,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.0025,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00010202540256072371,
+          "regional_abs_max": 2.1380741570209416e-05,
+          "norm_error": 6.092903959142859e-13,
+          "pass": true
+        }
+      ],
+      "variable_mass_CN_Chebyshev": [
+        {
+          "dt_fs": 0.02,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0073847111743086955,
+          "regional_abs_max": 0.0011270237577498676,
+          "norm_error": 5.241362899255364e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.01,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0016579361717382053,
+          "regional_abs_max": 0.0002821669636483559,
+          "norm_error": 9.119371924271036e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.005,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0004655308399251288,
+          "regional_abs_max": 7.035653705744771e-05,
+          "norm_error": 1.7956747200287282e-12,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.0025,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00019096935312792152,
+          "regional_abs_max": 1.7572556495815128e-05,
+          "norm_error": 4.211964110822919e-12,
+          "pass": true
+        }
+      ]
+    },
+    "Stop band": {
+      "constant_mass_CN_FFT_SSF": [
+        {
+          "dt_fs": 0.02,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.023305552533542016,
+          "regional_abs_max": 0.001359198274615947,
+          "norm_error": 2.802202914153895e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.01,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.001688096969041789,
+          "regional_abs_max": 0.0003827352521116323,
+          "norm_error": 2.639000129533997e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.005,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0004250491489048309,
+          "regional_abs_max": 9.471285382772754e-05,
+          "norm_error": 6.901146321069973e-13,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.0025,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00011248625269346565,
+          "regional_abs_max": 2.36227989675597e-05,
+          "norm_error": 5.329070518200751e-13,
+          "pass": true
+        }
+      ],
+      "variable_mass_CN_Chebyshev": [
+        {
+          "dt_fs": 0.02,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.008303585359876383,
+          "regional_abs_max": 0.0012258276784191668,
+          "norm_error": 5.284661597215745e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.01,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00186271494604945,
+          "regional_abs_max": 0.000307876641029603,
+          "norm_error": 9.140466161738914e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.005,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0005073551980444818,
+          "regional_abs_max": 7.68507617355807e-05,
+          "norm_error": 1.80810921790453e-12,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.0025,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00020910865789055448,
+          "regional_abs_max": 1.920945688860254e-05,
+          "norm_error": 4.242162177092723e-12,
+          "pass": true
+        }
+      ]
+    },
+    "Sub-barrier": {
+      "constant_mass_CN_FFT_SSF": [
+        {
+          "dt_fs": 0.02,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.033263023099424194,
+          "regional_abs_max": 0.0022794580798974617,
+          "norm_error": 2.886579864025407e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.01,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0005688683859320719,
+          "regional_abs_max": 0.0001125394751061437,
+          "norm_error": 2.594591208548991e-13,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.005,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00015230583425747952,
+          "regional_abs_max": 2.713181123537023e-05,
+          "norm_error": 6.87672141452822e-13,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.0025,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 5.248782009246706e-05,
+          "regional_abs_max": 6.752801137932529e-06,
+          "norm_error": 8.766321002440236e-13,
+          "pass": true
+        }
+      ],
+      "variable_mass_CN_Chebyshev": [
+        {
+          "dt_fs": 0.02,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.009198830280703636,
+          "regional_abs_max": 0.00041171475149404113,
+          "norm_error": 5.56776846849516e-13,
+          "pass": false
+        },
+        {
+          "dt_fs": 0.01,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.0006592864756170138,
+          "regional_abs_max": 9.954734509043384e-05,
+          "norm_error": 9.753309271332e-13,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.005,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.00021637541216202178,
+          "regional_abs_max": 2.460938675863389e-05,
+          "norm_error": 1.978639474486954e-12,
+          "pass": true
+        },
+        {
+          "dt_fs": 0.0025,
+          "dx_nm": 0.1,
+          "trajectory_time_fs": 18.0,
+          "density_L1_max": 0.000123979543078313,
+          "regional_abs_max": 6.1386991123679735e-06,
+          "norm_error": 4.086064819830426e-12,
+          "pass": true
+        }
+      ]
+    }
+  },
+  "render_validation": {
+    "method": "full xyz density, fixed two VTK isosurfaces",
+    "reference_initial_peak_nm^-3": 9.052535460796207e-06,
+    "levels": [
+      0.008,
+      0.12
+    ],
+    "grid_nm": [
+      0.5,
+      2.5,
+      2.5
+    ],
+    "computed_physical_frames": 249,
+    "rendered_physical_frames": 129,
+    "movie_N": [
+      1,
+      10,
+      20
+    ],
+    "spectrum_N": [
+      1,
+      10,
+      20,
+      50,
+      100
+    ],
+    "transverse_modes": 625
+  },
+  "validation": {
+    "stationary": {
+      "grid_points": 80243,
+      "root_count": 704,
+      "analytic_max_abs": {
+        "1": 1.7763568394002505e-15,
+        "10": 5.013629511552153e-10,
+        "20": 4.040520473758136e-09,
+        "50": 6.04221818134576e-08,
+        "100": 2.9770276677165697e-07
+      },
+      "flux_max_abs": {
+        "1": 3.3306690738754696e-15,
+        "10": 4.393523322931969e-10,
+        "20": 3.767196332660205e-09,
+        "50": 5.244518019864586e-08,
+        "100": 3.579646470353026e-07
+      },
+      "analytic_resonant_peak_error": 1.4954704141700859e-13,
+      "widths_eV": [
+        1.3703870981061624e-07,
+        2.4621219151091195e-06,
+        5.834355696010162e-05,
+        0.002909118686941922
+      ]
+    },
+    "packet": {
+      "Allowed": {
+        "E_eV": 1.80133125,
+        "N": [
+          1,
+          10,
+          20,
+          50,
+          100
+        ],
+        "T": [
+          0.9821969250709477,
+          0.9795215931730976,
+          0.9805765821203144,
+          0.9805827948060867,
+          0.9805827948060865
+        ],
+        "R": [
+          0.01780307492905206,
+          0.020478406826901704,
+          0.01942341787968514,
+          0.019417205193912542,
+          0.019417205193912494
+        ],
+        "refinement_max_abs": 8.326672684688674e-15,
+        "flux_max_abs": 9.992007221626409e-16
+      },
+      "Stop band": {
+        "E_eV": 1.9,
+        "N": [
+          1,
+          10,
+          20,
+          50,
+          100
+        ],
+        "T": [
+          0.9263108211782043,
+          0.03543534437385924,
+          0.008261440966052178,
+          0.00797753444478641,
+          0.007977534294375989
+        ],
+        "R": [
+          0.07368917882179553,
+          0.9645646556261405,
+          0.9917385590339476,
+          0.9920224655552135,
+          0.9920224657056231
+        ],
+        "refinement_max_abs": 2.426148171252862e-11,
+        "flux_max_abs": 8.881784197001252e-16
+      },
+      "Sub-barrier": {
+        "E_eV": 1.0913632235830497,
+        "N": [
+          1,
+          10,
+          20,
+          50,
+          100
+        ],
+        "T": [
+          0.013187255542135972,
+          0.10127826870167195,
+          0.10128018399206182,
+          0.10128433406853753,
+          0.1012872872556925
+        ],
+        "R": [
+          0.9868127444578635,
+          0.8987217312983274,
+          0.8987198160079377,
+          0.8987156659314619,
+          0.8987127127443076
+        ],
+        "refinement_max_abs": 3.077471575130275e-06,
+        "flux_max_abs": 6.661338147750939e-16
+      }
+    },
+    "dynamics": {
+      "Allowed_1": {
+        "nk": 801,
+        "field_sample_relative_max": 4.370924855899231e-10,
+        "initial_mass": 1.0000000000484461,
+        "min_visible_mass": 0.9999623436968571,
+        "max_visible_mass": 1.0000000009351107,
+        "max_right_region": 0.982196278723266,
+        "end_inside": 4.832680917514203e-07,
+        "end_right": 0.982196278723266,
+        "end_time_fs": 228.36922652004387,
+        "global_end_regions": [
+          0.01780350999993796,
+          3.4802756898599796e-07,
+          0.982196141972493
+        ],
+        "flux_inside_vs_density_max_abs": 0.0011307832680916285,
+        "field_target_pass": true,
+        "partial_dwell_fs": 3.76068992386885,
+        "fine_inside_flux_max_abs": 1.695165590470671e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Allowed_10": {
+        "nk": 801,
+        "field_sample_relative_max": 2.669173465887838e-10,
+        "initial_mass": 1.0000000003828107,
+        "min_visible_mass": 0.9999698416606436,
+        "max_visible_mass": 1.0000164689673525,
+        "max_right_region": 0.9793108140976311,
+        "end_inside": 0.0012578222139857569,
+        "end_right": 0.9793108140976311,
+        "end_time_fs": 249.73311400739527,
+        "global_end_regions": [
+          0.019437398932650285,
+          0.001253086047520946,
+          0.9793095150198288
+        ],
+        "flux_inside_vs_density_max_abs": 0.0014525255438467277,
+        "field_target_pass": true,
+        "partial_dwell_fs": 48.97610691506627,
+        "fine_inside_flux_max_abs": 8.322278339424616e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Allowed_20": {
+        "nk": 801,
+        "field_sample_relative_max": 2.750253599079381e-10,
+        "initial_mass": 1.0000000003828033,
+        "min_visible_mass": 0.9999402003712029,
+        "max_visible_mass": 1.0000300801511446,
+        "max_right_region": 0.9772879320160376,
+        "end_inside": 0.012142200778491005,
+        "end_right": 0.9772879320160376,
+        "end_time_fs": 273.47076677111903,
+        "global_end_regions": [
+          0.010574891860791191,
+          0.012179087941475819,
+          0.977246020197733
+        ],
+        "flux_inside_vs_density_max_abs": 0.0015684927191280673,
+        "field_target_pass": true,
+        "partial_dwell_fs": 99.2039024338188,
+        "fine_inside_flux_max_abs": 9.693121660966919e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Stop band_1": {
+        "nk": 801,
+        "field_sample_relative_max": 3.441215601562073e-10,
+        "initial_mass": 1.000000000811013,
+        "min_visible_mass": 1.000000000811013,
+        "max_visible_mass": 1.0003521785441734,
+        "max_right_region": 0.9263103577204989,
+        "end_inside": 2.917929601837899e-07,
+        "end_right": 0.9263103577204989,
+        "end_time_fs": 222.36046427615008,
+        "global_end_regions": [
+          0.07368962213170038,
+          1.6478794828689303e-07,
+          0.9263102130803513
+        ],
+        "flux_inside_vs_density_max_abs": 0.0021384711328842967,
+        "field_target_pass": true,
+        "partial_dwell_fs": 2.8156640228544623,
+        "fine_inside_flux_max_abs": 4.0297273845767145e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Stop band_10": {
+        "nk": 801,
+        "field_sample_relative_max": 3.40681066445883e-10,
+        "initial_mass": 1.0000000010698948,
+        "min_visible_mass": 0.999999963569493,
+        "max_visible_mass": 1.0008899060285035,
+        "max_right_region": 0.035260723005824855,
+        "end_inside": 0.00034421009737190927,
+        "end_right": 0.035260723005824855,
+        "end_time_fs": 243.16223346729782,
+        "global_end_regions": [
+          0.9643958236205676,
+          0.00034407366951567236,
+          0.03526010270991669
+        ],
+        "flux_inside_vs_density_max_abs": 0.0052547598634080095,
+        "field_target_pass": true,
+        "partial_dwell_fs": 15.60378331884212,
+        "fine_inside_flux_max_abs": 9.79378454226687e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Stop band_20": {
+        "nk": 801,
+        "field_sample_relative_max": 3.3396881994151363e-10,
+        "initial_mass": 1.0000000010699008,
+        "min_visible_mass": 1.0000000010699008,
+        "max_visible_mass": 1.0008920176906366,
+        "max_right_region": 0.00441563495334521,
+        "end_inside": 0.006504368562150904,
+        "end_right": 0.00441563495334521,
+        "end_time_fs": 266.27531034635086,
+        "global_end_regions": [
+          0.9890824473184873,
+          0.006505673732329301,
+          0.004411878949183377
+        ],
+        "flux_inside_vs_density_max_abs": 0.005352641216725629,
+        "field_target_pass": true,
+        "partial_dwell_fs": 17.22110196802778,
+        "fine_inside_flux_max_abs": 0.00011800610519660526,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Sub-barrier_1": {
+        "nk": 1601,
+        "field_sample_relative_max": 1.6105428059263592e-10,
+        "initial_mass": 1.0000000015952275,
+        "min_visible_mass": 1.0000000015952275,
+        "max_visible_mass": 1.0004573215992218,
+        "max_right_region": 0.013187251801067838,
+        "end_inside": 5.4223268281988843e-08,
+        "end_right": 0.013187251801067838,
+        "end_time_fs": 293.3929778729242,
+        "global_end_regions": [
+          0.9868127507025376,
+          7.337497553994154e-10,
+          0.01318724856371267
+        ],
+        "flux_inside_vs_density_max_abs": 0.005954608172582396,
+        "field_target_pass": true,
+        "partial_dwell_fs": 0.6945499806283489,
+        "fine_inside_flux_max_abs": 3.594036760549285e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Sub-barrier_10": {
+        "nk": 3201,
+        "field_sample_relative_max": 0.00030257002059008015,
+        "initial_mass": 1.0000000835164824,
+        "min_visible_mass": 0.009342343215944716,
+        "max_visible_mass": 1.0002547264832131,
+        "max_right_region": 0.07055890549733489,
+        "end_inside": 0.004440248064972124,
+        "end_right": 0.0027378822801826597,
+        "end_time_fs": 6000.0,
+        "adaptive_k": true,
+        "global_end_regions": [
+          0.8964470168453185,
+          0.0044459157453675124,
+          0.099107067409314
+        ],
+        "flux_inside_vs_density_max_abs": 0.004910520606627777,
+        "field_target_pass": true,
+        "partial_dwell_fs": 270.747244363488,
+        "fine_inside_flux_max_abs": 9.075238099290339e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      },
+      "Sub-barrier_20": {
+        "nk": 1601,
+        "field_sample_relative_max": 0.0014610324825312362,
+        "initial_mass": 1.0000008347880187,
+        "min_visible_mass": 0.03897216701018688,
+        "max_visible_mass": 1.000229226393365,
+        "max_right_region": 0.05505917420939888,
+        "end_inside": 0.02385868693269251,
+        "end_right": 0.008982218709085884,
+        "end_time_fs": 6000.0,
+        "adaptive_k": true,
+        "global_end_regions": [
+          0.8864022787142545,
+          0.02387098346420205,
+          0.08972673782154345
+        ],
+        "flux_inside_vs_density_max_abs": 0.005285245795308521,
+        "field_target_pass": true,
+        "partial_dwell_fs": 478.65868463918287,
+        "fine_inside_flux_max_abs": 8.965155003629044e-05,
+        "spatial_flux_target_pass": true,
+        "fine_inside_dx_nm": 0.1
+      }
+    }
+  }
+}
